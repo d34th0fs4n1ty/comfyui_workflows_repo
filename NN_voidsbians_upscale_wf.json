@@ -1,0 +1,3138 @@
+{
+  "id": "8d28b133-d341-4339-a3cb-e30289c4dc11",
+  "revision": 0,
+  "last_node_id": 94,
+  "last_link_id": 170,
+  "nodes": [
+    {
+      "id": 34,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -276.66664609455097,
+        -818.3332310672113
+      ],
+      "size": [
+        425,
+        104.70052083333334
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "{a towering|a looming|a shimmering|a fractured} {cosmic|timeless|eldritch|ethereal} entity wrapped in {billowing|tattered|pristine|glowing} white fabric that {flows like liquid time|ripples with unseen winds|bleeds starlight|defies gravity}, its {hooded|faceless|many-eyed|void-like} visage hinting at {infinite depth|forgotten epochs|parallel dimensions|the birth of galaxies}. The fabric {swirls with constellations|bleaches into oblivion|pulses with chronal energy|tears at the seams of reality}, revealing {glimpses of nebulas|shifting timelines|ancient sigils|the fabric of spacetime itself} beneath. {Set against a dying starscape|Framed by a black hole's accretion disk|Bathed in the light of a collapsing universe|Backdropped by a quantum foam storm}, the entity's {gesture|posture|aura} suggests {a silent prophecy|an inevitable decay|a whispered secret|the unraveling of all things}. {High-angle|Low-angle|Macro|Wide-lens} perspective enhances its {monumental scale|uncanny intimacy|otherworldly detachment|sublime terror}, rendered in {hyper-realistic|cel-shaded|oil-painted|photographic} style with {iridescent|monochrome|neon|sepia} highlights that {shift as you look|burn into the retina|fade like memories|crack like porcelain}."
+      ]
+    },
+    {
+      "id": 37,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -294.7154027425698,
+        -972.4180680348725
+      ],
+      "size": [
+        575,
+        108.33333333333334
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "1girl, horns, solo, long hair, pointy ears, looking at viewer, black hair, bare shoulders, , upper body, sheep horns, , black eyes, dress, choker, curled horns, (single braid:1.5), large perky breasts,, detached sleeves, , black dress, nose, from side,  black hair,  eyelashes, lace see-through, , looking to the side, strapless dress, demon girl, light particles, abstract grey and white background, bangs, , backlighting, red rim lighting, white sparkles, geometric shapes top black background,  very long hair,\nmasterwork, masterpiece, best quality, detailed, depth of field,, high detail, best quality, very aesthetic, 8k, dynamic pose, depth of field, dynamic angle, adult, aged up"
+      ]
+    },
+    {
+      "id": 45,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        167.8666088822102,
+        -806.8403634570051
+      ],
+      "size": [
+        575,
+        104.70052083333334
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "1guy, horns, solo, wild hair, pointy ears, looking down, red hair, huge shoulders, , full body, ram horns, , black eyes, leather, sword, totem, curled horns, chest muscles,, leather, chains,, handsome, from side,, looking to the side,  light particles, abstract grey and white background, bangs, , backlighting, red rim lighting, white sparkles, geometric shapes top black background,  wild curly hair,\nmasterwork, masterpiece, best quality, detailed, depth of field,, high detail, best quality, very aesthetic, 8k, dynamic pose, depth of field, dynamic angle, adult, aged up"
+      ]
+    },
+    {
+      "id": 52,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        318.4984726493381,
+        -652.5918759033608
+      ],
+      "size": [
+        558.3333333333334,
+        88
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "1girl, baby blue eyes, purple hair, __hairstyles__ hair, red lipstick, jumping, leg spread, white lace gown, soft focus, intimate angle, golden hour lighting, dragons lair, chains, hanging cages, dark souls 3 aesthetic, dramatic lighting, dimly lit"
+      ]
+    },
+    {
+      "id": 30,
+      "type": "4d6ca675-9627-4860-b053-c3fec2ffae96",
+      "pos": [
+        -219.39390847114018,
+        -136.18167964530198
+      ],
+      "size": [
+        187.5,
+        26
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "proxyWidgets": [],
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.5.2"
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 44,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -265.703637326272,
+        -660.7844283806879
+      ],
+      "size": [
+        558.3333333333334,
+        191.66666666666669
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "1girl, horns, solo, pointy ears, silver body etchings, huge earrings, looking at viewer,  bare shoulders, half nude standing, spiral horns, , black eyes, bilateral hematoma, running mascara, professional makeup, smiling , intricate black lace dress, choker, curled horns(black, fade to blue to red), (single ponytail braid:1.5), medium pointy breasts, bare breasts , sleeves, , miniskirt, nose ring, black and white striped pantyhose, dynamic perspective, gradient rainbow hair, ,thick eyelashes, tall curvy body, gymnast body, head tilted down, black angel wings, tarnished wings, falling feathers, light particles, dust motes, abstract red black and white background, bangs, dynamic pose , backlighting, diffused blue rim lighting, red glitter all over body, sparkles, glitter splash, geometric shapes, top black background, full body, panties pulled down to knees, thigh-highs, fishnet stockings, rainbow toe socks, pussy dripping cum, foreshortened, sexy eyes, insanely detailed, masterwork, masterpiece, best quality,  detailed, depth of field, , high detail, best quality, very aesthetic, 8k, dynamic pose, depth of field, dynamic angle, adult,  aged 18"
+      ]
+    },
+    {
+      "id": 29,
+      "type": "Note",
+      "pos": [
+        -262.30207810487127,
+        -418.04533831266696
+      ],
+      "size": [
+        829.9479166666667,
+        88
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "{a towering|a looming|a shimmering|a fractured} {cosmic|timeless|eldritch|ethereal} entity wrapped in {billowing|tattered|pristine|glowing} white fabric that {flows like liquid time|ripples with unseen winds|bleeds starlight|defies gravity}, its {hooded|faceless|many-eyed|void-like} visage hinting at {infinite depth|forgotten epochs|parallel dimensions|the birth of galaxies}. The fabric {swirls with constellations|bleaches into oblivion|pulses with chronal energy|tears at the seams of reality}, revealing {glimpses of nebulas|shifting timelines|ancient sigils|the fabric of spacetime itself} beneath. {Set against a dying starscape|Framed by a black hole's accretion disk|Bathed in the light of a collapsing universe|Backdropped by a quantum foam storm}, the entity's {gesture|posture|aura} suggests {a silent prophecy|an inevitable decay|a whispered secret|the unraveling of all things}. {High-angle|Low-angle|Macro|Wide-lens} perspective enhances its {monumental scale|uncanny intimacy|otherworldly detachment|sublime terror}, rendered in {hyper-realistic|cel-shaded|oil-painted|photographic} style with {iridescent|monochrome|neon|sepia} highlights that {shift as you look|burn into the retina|fade like memories|crack like porcelain}."
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 91,
+      "type": "SaveImage",
+      "pos": [
+        606.5380208480102,
+        38.559131940292296
+      ],
+      "size": [
+        280.12325615823636,
+        270
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 163
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.17.2"
+      },
+      "widgets_values": [
+        "honey_void/voids_regular_size"
+      ]
+    },
+    {
+      "id": 63,
+      "type": "f6b23c1a-7658-47d8-b812-9284ba035cc4",
+      "pos": [
+        -142.30210985508975,
+        112.14685813415218
+      ],
+      "size": [
+        154.55454864501954,
+        106
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            144
+          ]
+        },
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            145
+          ]
+        },
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            146
+          ]
+        },
+        {
+          "name": "CONDITIONING_1",
+          "type": "CONDITIONING",
+          "links": [
+            147
+          ]
+        },
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "proxyWidgets": [],
+        "cnr_id": "comfy-core",
+        "ver": "0.17.2"
+      },
+      "widgets_values": [],
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 76,
+      "type": "53744c11-2c5b-4c21-b482-18d7ec3688d7",
+      "pos": [
+        201.9588106098706,
+        268.3924665763981
+      ],
+      "size": [
+        285.774598839926,
+        109.28341501916566
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 144
+        },
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 145
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 146
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 147
+        }
+      ],
+      "outputs": [
+        {
+          "label": "SIZE_SMALL_IMAGE",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            163
+          ]
+        },
+        {
+          "label": "SIZE_LARGE_IMAGE",
+          "name": "IMAGE_1",
+          "type": "IMAGE",
+          "links": [
+            164
+          ]
+        }
+      ],
+      "properties": {
+        "proxyWidgets": [],
+        "cnr_id": "comfy-core",
+        "ver": "0.17.2"
+      },
+      "widgets_values": [],
+      "color": "#332922",
+      "bgcolor": "#593930"
+    },
+    {
+      "id": 92,
+      "type": "SaveImage",
+      "pos": [
+        609.5135313867883,
+        542.6345921824992
+      ],
+      "size": [
+        274.0493833485068,
+        270
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 164
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.17.2"
+      },
+      "widgets_values": [
+        "honey_void/voids_1.5_size"
+      ]
+    }
+  ],
+  "links": [
+    [
+      144,
+      63,
+      0,
+      76,
+      0,
+      "VAE"
+    ],
+    [
+      145,
+      63,
+      1,
+      76,
+      1,
+      "MODEL"
+    ],
+    [
+      146,
+      63,
+      2,
+      76,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      147,
+      63,
+      3,
+      76,
+      3,
+      "CONDITIONING"
+    ],
+    [
+      163,
+      76,
+      0,
+      91,
+      0,
+      "IMAGE"
+    ],
+    [
+      164,
+      76,
+      1,
+      92,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "definitions": {
+    "subgraphs": [
+      {
+        "id": "4d6ca675-9627-4860-b053-c3fec2ffae96",
+        "version": 1,
+        "state": {
+          "lastGroupId": 0,
+          "lastNodeId": 94,
+          "lastLinkId": 170,
+          "lastRerouteId": 59
+        },
+        "revision": 0,
+        "config": {},
+        "name": "New Subgraph",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -744.3939562080319,
+            -158.1818055712487,
+            120,
+            40
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            325.6060437919681,
+            -158.1818055712487,
+            120,
+            40
+          ]
+        },
+        "inputs": [],
+        "outputs": [],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 12,
+            "type": "Note",
+            "pos": [
+              -496.21213802621384,
+              55.15154877970039
+            ],
+            "size": [
+              830,
+              185
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [],
+            "properties": {
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              "{a towering|a looming|a shimmering|a fractured} {cosmic|timeless|eldritch|ethereal} entity wrapped in {billowing|tattered|pristine|glowing} white fabric that {flows like liquid time|ripples with unseen winds|bleeds starlight|defies gravity}, its {hooded|faceless|many-eyed|void-like} visage hinting at {infinite depth|forgotten epochs|parallel dimensions|the birth of galaxies}. The fabric {swirls with constellations|bleaches into oblivion|pulses with chronal energy|tears at the seams of reality}, revealing {glimpses of nebulas|shifting timelines|ancient sigils|the fabric of spacetime itself} beneath. {Set against a dying starscape|Framed by a black hole's accretion disk|Bathed in the light of a collapsing universe|Backdropped by a quantum foam storm}, the entity's {gesture|posture|aura} suggests {a silent prophecy|an inevitable decay|a whispered secret|the unraveling of all things}. {High-angle|Low-angle|Macro|Wide-lens} perspective enhances its {monumental scale|uncanny intimacy|otherworldly detachment|sublime terror}, rendered in {hyper-realistic|cel-shaded|oil-painted|photographic} style with {iridescent|monochrome|neon|sepia} highlights that {shift as you look|burn into the retina|fade like memories|crack like porcelain}."
+            ],
+            "color": "#432",
+            "bgcolor": "#653"
+          }
+        ],
+        "groups": [],
+        "links": [],
+        "extra": {
+          "workflowRendererVersion": "LG",
+          "ue_links": [],
+          "links_added_by_ue": []
+        }
+      },
+      {
+        "id": "59cc7852-5415-4f47-91fe-9bce2784ee4d",
+        "version": 1,
+        "state": {
+          "lastGroupId": 0,
+          "lastNodeId": 94,
+          "lastLinkId": 170,
+          "lastRerouteId": 59
+        },
+        "revision": 0,
+        "config": {},
+        "name": "New Subgraph",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -536.6465106531219,
+            -880.4410335642144,
+            120,
+            60
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            1234.614218531537,
+            -550.9999223645659,
+            129.23636627197266,
+            80
+          ]
+        },
+        "inputs": [
+          {
+            "id": "0f1ff967-12f0-480d-bb43-55643d1eebea",
+            "name": "clip",
+            "type": "CLIP",
+            "linkIds": [
+              101
+            ],
+            "localized_name": "clip",
+            "pos": [
+              -436.64651065312194,
+              -860.4410335642144
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "88675c2b-90e5-41ba-bf0e-7fe58db6b406",
+            "name": "CONDITIONING",
+            "type": "CONDITIONING",
+            "linkIds": [
+              20
+            ],
+            "localized_name": "CONDITIONING",
+            "pos": [
+              1254.614218531537,
+              -530.9999223645659
+            ]
+          },
+          {
+            "id": "1d8a30e4-2b9b-4649-9a06-f9dc265153d9",
+            "name": "STRING",
+            "type": "STRING",
+            "linkIds": [
+              134
+            ],
+            "pos": [
+              1254.614218531537,
+              -510.9999223645659
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 14,
+            "type": "CLIPTextEncode",
+            "pos": [
+              649.1220796441604,
+              -544.1896053743919
+            ],
+            "size": [
+              498.7833550082887,
+              189.3185410358036
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "clip",
+                "name": "clip",
+                "type": "CLIP",
+                "link": 101
+              },
+              {
+                "localized_name": "text",
+                "name": "text",
+                "type": "STRING",
+                "widget": {
+                  "name": "text"
+                },
+                "link": 133
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "CONDITIONING",
+                "name": "CONDITIONING",
+                "type": "CONDITIONING",
+                "slot_index": 0,
+                "links": [
+                  20
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.8.2",
+              "Node name for S&R": "CLIPTextEncode",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              "\n"
+            ]
+          },
+          {
+            "id": 68,
+            "type": "PrimitiveStringMultiline",
+            "pos": [
+              -10.856328406334711,
+              -558.7070530831621
+            ],
+            "size": [
+              524.0765088290185,
+              213.17193108713502
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 0,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "STRING",
+                "name": "STRING",
+                "type": "STRING",
+                "links": [
+                  133,
+                  134
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.11.1",
+              "Node name for S&R": "PrimitiveStringMultiline"
+            },
+            "widgets_values": [
+              "embedding:IllustriousQual, embedding:lazynsfw, \nmind fractured, 2girls, nude, cosmic horrors, medium breasts, pussy, thick thighs, standing cunnilingus, eldritch entity, wrapped in desiccated filthy rags, burial shroud, dying starlight, hooded, many-eyed, void-like visage, hinting at forgotten epochs, parallel dimensions, the death of galaxies, the entity's sewn mouth suggests the unraveling of all things, psychedelic colors, acid trip, dmt entities in background, \n{High-angle|Low-angle|Macro|Wide-lens} perspective enhances their mind breaking lesbian sex, rendered in anime style with iridescent milky whites, obsidian shadows, and red blood splatter, optical illusion, best quality, newest, fine line illustration, "
+            ]
+          },
+          {
+            "id": 69,
+            "type": "PrimitiveStringMultiline",
+            "pos": [
+              -8.138540128746806,
+              -300.3872122181207
+            ],
+            "size": [
+              524.0765088290185,
+              213.17193108713502
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 1,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "STRING",
+                "name": "STRING",
+                "type": "STRING",
+                "links": []
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.11.1",
+              "Node name for S&R": "PrimitiveStringMultiline"
+            },
+            "widgets_values": [
+              "embedding:IllustriousQual, embedding:lazynsfw, \nmind fractured, 2girls, nude, cosmic horrors, medium breasts, pussy, thick thighs, standing cunnilingus, eldritch entity, wrapped in desiccated filthy rags, burial shroud, dying starlight, hooded, many-eyed, void-like visage, hinting at forgotten epochs, parallel dimensions, the death of galaxies, the entity's sewn mouth suggests the unraveling of all things, psychedelic colors, acid trip, dmt entities in background, \n{High-angle|Low-angle|Macro|Wide-lens} perspective enhances their mind breaking lesbian sex, rendered in anime style with iridescent milky whites, obsidian shadows, and red blood splatter, optical illusion, best quality, newest, fine line illustration, "
+            ]
+          },
+          {
+            "id": 70,
+            "type": "PrimitiveStringMultiline",
+            "pos": [
+              -15.690400692069655,
+              -815.719898361475
+            ],
+            "size": [
+              524.0765088290185,
+              213.17193108713502
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 2,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "STRING",
+                "name": "STRING",
+                "type": "STRING",
+                "links": []
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.11.1",
+              "Node name for S&R": "PrimitiveStringMultiline"
+            },
+            "widgets_values": [
+              "embedding:IllustriousQual, embedding:lazynsfw, \nmind fractured, 2girls, nude, cosmic horrors, medium breasts, pussy, thick thighs, standing cunnilingus, eldritch entity, wrapped in desiccated filthy rags, burial shroud, dying starlight, hooded, many-eyed, void-like visage, hinting at forgotten epochs, parallel dimensions, the death of galaxies, the entity's sewn mouth suggests the unraveling of all things, psychedelic colors, acid trip, dmt entities in background, \n{High-angle|Low-angle|Macro|Wide-lens} perspective enhances their mind breaking lesbian sex, rendered in anime style with iridescent milky whites, obsidian shadows, and red blood splatter, optical illusion, best quality, newest, fine line illustration, "
+            ]
+          }
+        ],
+        "groups": [],
+        "links": [
+          {
+            "id": 101,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 14,
+            "target_slot": 0,
+            "type": "CLIP"
+          },
+          {
+            "id": 20,
+            "origin_id": 14,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 133,
+            "origin_id": 68,
+            "origin_slot": 0,
+            "target_id": 14,
+            "target_slot": 1,
+            "type": "STRING"
+          },
+          {
+            "id": 134,
+            "origin_id": 68,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "STRING"
+          }
+        ],
+        "extra": {
+          "workflowRendererVersion": "LG"
+        }
+      },
+      {
+        "id": "9e231734-b4c2-444c-966c-26975d0683d1",
+        "version": 1,
+        "state": {
+          "lastGroupId": 0,
+          "lastNodeId": 94,
+          "lastLinkId": 170,
+          "lastRerouteId": 59
+        },
+        "revision": 0,
+        "config": {},
+        "name": "LoRa",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -119.40578619350298,
+            48.630687483854274,
+            120,
+            80
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            412.7135360427101,
+            48.630687483854274,
+            120,
+            80
+          ]
+        },
+        "inputs": [
+          {
+            "id": "536b45af-dfab-4257-a7b8-719143d7a980",
+            "name": "model",
+            "type": "MODEL",
+            "linkIds": [
+              95
+            ],
+            "localized_name": "model",
+            "pos": [
+              -19.405786193502976,
+              68.63068748385427
+            ]
+          },
+          {
+            "id": "c0b134d9-c9ca-403a-bdfc-c2d73a17fcfd",
+            "name": "clip",
+            "type": "CLIP",
+            "linkIds": [
+              98
+            ],
+            "localized_name": "clip",
+            "pos": [
+              -19.405786193502976,
+              88.63068748385427
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "b7052e6a-f9c7-4fea-9bbd-b783861c96e9",
+            "name": "MODEL",
+            "type": "MODEL",
+            "linkIds": [
+              107
+            ],
+            "localized_name": "MODEL",
+            "pos": [
+              432.7135360427101,
+              68.63068748385427
+            ]
+          },
+          {
+            "id": "1ee6dfb5-a1c3-4691-a440-a51cc0608fd7",
+            "name": "CLIP",
+            "type": "CLIP",
+            "linkIds": [
+              110
+            ],
+            "localized_name": "CLIP",
+            "pos": [
+              432.7135360427101,
+              88.63068748385427
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 59,
+            "type": "LoraLoader",
+            "pos": [
+              64.84534122095855,
+              292.53016543867113
+            ],
+            "size": [
+              291.11818542480466,
+              126
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 4,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 128
+              },
+              {
+                "localized_name": "clip",
+                "name": "clip",
+                "type": "CLIP",
+                "link": 127
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "MODEL",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  107
+                ]
+              },
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  110
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.17.2",
+              "Node name for S&R": "LoraLoader"
+            },
+            "widgets_values": [
+              "People'sWorks_v9_Illusv1.0_128dim.safetensors",
+              1,
+              1.01
+            ]
+          },
+          {
+            "id": 57,
+            "type": "LoraLoader",
+            "pos": [
+              61.59535061790542,
+              -43.34925759973189
+            ],
+            "size": [
+              291.11818542480466,
+              126
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 95
+              },
+              {
+                "localized_name": "clip",
+                "name": "clip",
+                "type": "CLIP",
+                "link": 98
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "MODEL",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  125
+                ]
+              },
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  126
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.17.2",
+              "Node name for S&R": "LoraLoader"
+            },
+            "widgets_values": [
+              "Fat_Mons_ILXL.safetensors",
+              1.128333435058594,
+              1.01
+            ]
+          },
+          {
+            "id": 65,
+            "type": "LoraLoader",
+            "pos": [
+              63.46865009926624,
+              124.65100357391904
+            ],
+            "size": [
+              291.11818542480466,
+              126
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 125
+              },
+              {
+                "localized_name": "clip",
+                "name": "clip",
+                "type": "CLIP",
+                "link": 126
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "MODEL",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  128
+                ]
+              },
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  127
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.17.2",
+              "Node name for S&R": "LoraLoader"
+            },
+            "widgets_values": [
+              "xenotripILL.safetensors",
+              1.2475000000000005,
+              1.01
+            ]
+          }
+        ],
+        "groups": [],
+        "links": [
+          {
+            "id": 95,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 57,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 98,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 57,
+            "target_slot": 1,
+            "type": "CLIP"
+          },
+          {
+            "id": 107,
+            "origin_id": 59,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 110,
+            "origin_id": 59,
+            "origin_slot": 1,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "CLIP"
+          },
+          {
+            "id": 125,
+            "origin_id": 57,
+            "origin_slot": 0,
+            "target_id": 65,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 126,
+            "origin_id": 57,
+            "origin_slot": 1,
+            "target_id": 65,
+            "target_slot": 1,
+            "type": "CLIP"
+          },
+          {
+            "id": 127,
+            "origin_id": 65,
+            "origin_slot": 1,
+            "target_id": 59,
+            "target_slot": 1,
+            "type": "CLIP"
+          },
+          {
+            "id": 128,
+            "origin_id": 65,
+            "origin_slot": 0,
+            "target_id": 59,
+            "target_slot": 0,
+            "type": "MODEL"
+          }
+        ],
+        "extra": {
+          "workflowRendererVersion": "LG"
+        }
+      },
+      {
+        "id": "f6b23c1a-7658-47d8-b812-9284ba035cc4",
+        "version": 1,
+        "state": {
+          "lastGroupId": 0,
+          "lastNodeId": 94,
+          "lastLinkId": 170,
+          "lastRerouteId": 59
+        },
+        "revision": 0,
+        "config": {},
+        "name": "Models and LoRa",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -395.452223194569,
+            103.12157166658179,
+            120,
+            40
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            903.0493644965417,
+            124.87328594226769,
+            138.29090881347656,
+            140
+          ]
+        },
+        "inputs": [],
+        "outputs": [
+          {
+            "id": "9b159fb0-0f7e-41ea-83b9-ae0238bd6c53",
+            "name": "VAE",
+            "type": "VAE",
+            "linkIds": [
+              60
+            ],
+            "localized_name": "VAE",
+            "pos": [
+              923.0493644965417,
+              144.87328594226767
+            ]
+          },
+          {
+            "id": "8142771d-074c-4396-8be4-71b3172fc6e2",
+            "name": "MODEL",
+            "type": "MODEL",
+            "linkIds": [
+              115
+            ],
+            "localized_name": "MODEL",
+            "pos": [
+              923.0493644965417,
+              164.87328594226767
+            ]
+          },
+          {
+            "id": "8c1d0fce-fcad-4b1a-ad78-b3c8b1eb6a38",
+            "name": "CONDITIONING",
+            "type": "CONDITIONING",
+            "linkIds": [
+              131
+            ],
+            "localized_name": "CONDITIONING",
+            "pos": [
+              923.0493644965417,
+              184.87328594226767
+            ]
+          },
+          {
+            "id": "f23997dd-909d-4280-8eff-31c0abeef4b8",
+            "name": "CONDITIONING_1",
+            "type": "CONDITIONING",
+            "linkIds": [
+              132
+            ],
+            "localized_name": "CONDITIONING_1",
+            "pos": [
+              923.0493644965417,
+              204.87328594226767
+            ]
+          },
+          {
+            "id": "57542ea4-7ff7-4428-8a96-6c54caff42df",
+            "name": "STRING",
+            "type": "STRING",
+            "linkIds": [
+              170
+            ],
+            "pos": [
+              923.0493644965417,
+              224.87328594226767
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 67,
+            "type": "CLIPTextEncode",
+            "pos": [
+              406.78788065254264,
+              308.71797578665877
+            ],
+            "size": [
+              342.56902070953987,
+              109.66200018603863
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "clip",
+                "name": "clip",
+                "type": "CLIP",
+                "link": 130
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "CONDITIONING",
+                "name": "CONDITIONING",
+                "type": "CONDITIONING",
+                "slot_index": 0,
+                "links": [
+                  132
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.8.2",
+              "Node name for S&R": "CLIPTextEncode",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              "embedding:lazyneg, shiny skin, "
+            ]
+          },
+          {
+            "id": 66,
+            "type": "59cc7852-5415-4f47-91fe-9bce2784ee4d",
+            "pos": [
+              399.7570419802589,
+              172.78037656942328
+            ],
+            "size": [
+              288.893579573224,
+              80.41898331235686
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "clip",
+                "name": "clip",
+                "type": "CLIP",
+                "link": 129
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "CONDITIONING",
+                "name": "CONDITIONING",
+                "type": "CONDITIONING",
+                "links": [
+                  131
+                ]
+              },
+              {
+                "name": "STRING",
+                "type": "STRING",
+                "links": [
+                  170
+                ]
+              }
+            ],
+            "properties": {
+              "proxyWidgets": [],
+              "cnr_id": "comfy-core",
+              "ver": "0.17.2"
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 62,
+            "type": "9e231734-b4c2-444c-966c-26975d0683d1",
+            "pos": [
+              165.4982781913665,
+              45.923662840272534
+            ],
+            "size": [
+              140,
+              46
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 113
+              },
+              {
+                "localized_name": "clip",
+                "name": "clip",
+                "type": "CLIP",
+                "link": 114
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "MODEL",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  115
+                ]
+              },
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  129,
+                  130
+                ]
+              }
+            ],
+            "properties": {
+              "proxyWidgets": [],
+              "cnr_id": "comfy-core",
+              "ver": "0.17.2"
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 4,
+            "type": "CheckpointLoaderSimple",
+            "pos": [
+              -215.45222319456903,
+              80.77959190030492
+            ],
+            "size": [
+              314.97395833333337,
+              108.95833333333334
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "MODEL",
+                "name": "MODEL",
+                "type": "MODEL",
+                "slot_index": 0,
+                "links": [
+                  113
+                ]
+              },
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "slot_index": 1,
+                "links": [
+                  114
+                ]
+              },
+              {
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "slot_index": 2,
+                "links": [
+                  60
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.8.2",
+              "Node name for S&R": "CheckpointLoaderSimple",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              "illustrious\\loxsMixPixmania_PixmaniaV30.safetensors"
+            ]
+          }
+        ],
+        "groups": [],
+        "links": [
+          {
+            "id": 113,
+            "origin_id": 4,
+            "origin_slot": 0,
+            "target_id": 62,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 114,
+            "origin_id": 4,
+            "origin_slot": 1,
+            "target_id": 62,
+            "target_slot": 1,
+            "type": "CLIP"
+          },
+          {
+            "id": 60,
+            "origin_id": 4,
+            "origin_slot": 2,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "VAE"
+          },
+          {
+            "id": 115,
+            "origin_id": 62,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "MODEL",
+            "parentId": 59
+          },
+          {
+            "id": 129,
+            "origin_id": 62,
+            "origin_slot": 1,
+            "target_id": 66,
+            "target_slot": 0,
+            "type": "CLIP",
+            "parentId": 55
+          },
+          {
+            "id": 130,
+            "origin_id": 62,
+            "origin_slot": 1,
+            "target_id": 67,
+            "target_slot": 0,
+            "type": "CLIP",
+            "parentId": 54
+          },
+          {
+            "id": 131,
+            "origin_id": 66,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 2,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 132,
+            "origin_id": 67,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 3,
+            "type": "CONDITIONING",
+            "parentId": 57
+          },
+          {
+            "id": 170,
+            "origin_id": 66,
+            "origin_slot": 1,
+            "target_id": -20,
+            "target_slot": 4,
+            "type": "STRING",
+            "parentId": 56
+          }
+        ],
+        "reroutes": [
+          {
+            "id": 54,
+            "pos": [
+              313.61935870705173,
+              324.8242773542376
+            ],
+            "linkIds": [
+              130
+            ]
+          },
+          {
+            "id": 55,
+            "pos": [
+              393.1143769915069,
+              78.18039749794112
+            ],
+            "linkIds": [
+              129
+            ]
+          },
+          {
+            "id": 56,
+            "parentId": 58,
+            "pos": [
+              823.6210622070512,
+              227.46853876542818
+            ],
+            "linkIds": [
+              170
+            ]
+          },
+          {
+            "id": 57,
+            "pos": [
+              751.2233913906712,
+              208.11783995176475
+            ],
+            "linkIds": [
+              132
+            ]
+          },
+          {
+            "id": 58,
+            "pos": [
+              822.4061086138155,
+              277.3576868895932
+            ],
+            "linkIds": [
+              170
+            ]
+          },
+          {
+            "id": 59,
+            "pos": [
+              686.710419856995,
+              57.73301246461224
+            ],
+            "linkIds": [
+              115
+            ]
+          }
+        ],
+        "extra": {
+          "workflowRendererVersion": "LG"
+        }
+      },
+      {
+        "id": "418fb6a1-89b9-4045-a61b-5653b302d662",
+        "version": 1,
+        "state": {
+          "lastGroupId": 0,
+          "lastNodeId": 94,
+          "lastLinkId": 170,
+          "lastRerouteId": 59
+        },
+        "revision": 0,
+        "config": {},
+        "name": "Ksampler",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -95.06895745549267,
+            260.84670732218615,
+            120,
+            120
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            636.0012377771408,
+            259.5879334240161,
+            125.52727508544922,
+            80
+          ]
+        },
+        "inputs": [
+          {
+            "id": "8889b027-b7bc-4532-9d37-08fc451a1fbc",
+            "name": "model",
+            "type": "MODEL",
+            "linkIds": [
+              118
+            ],
+            "localized_name": "model",
+            "pos": [
+              4.931042544507335,
+              280.84670732218615
+            ]
+          },
+          {
+            "id": "f0454fac-e495-4dfe-945b-f9f4ab052f1e",
+            "name": "positive",
+            "type": "CONDITIONING",
+            "linkIds": [
+              119
+            ],
+            "localized_name": "positive",
+            "pos": [
+              4.931042544507335,
+              300.84670732218615
+            ]
+          },
+          {
+            "id": "57bedada-c7e3-4aee-bbc0-ca3eb64db2a6",
+            "name": "negative",
+            "type": "CONDITIONING",
+            "linkIds": [
+              120
+            ],
+            "localized_name": "negative",
+            "pos": [
+              4.931042544507335,
+              320.84670732218615
+            ]
+          },
+          {
+            "id": "41404a12-16d8-4f7a-9ee2-6b9ea2c978c2",
+            "name": "seed",
+            "type": "INT",
+            "linkIds": [
+              165
+            ],
+            "pos": [
+              4.931042544507335,
+              340.84670732218615
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "d7876b65-c20e-4360-8851-584f0fb7838f",
+            "name": "LATENT",
+            "type": "LATENT",
+            "linkIds": [
+              58
+            ],
+            "localized_name": "LATENT",
+            "pos": [
+              656.0012377771408,
+              279.5879334240161
+            ]
+          },
+          {
+            "id": "02c69f7c-3e5b-412f-a6e6-da7aa6a7ddfa",
+            "name": "LATENT_1",
+            "type": "LATENT",
+            "linkIds": [
+              135
+            ],
+            "label": "LATENT_to_NN",
+            "pos": [
+              656.0012377771408,
+              299.5879334240161
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 3,
+            "type": "KSampler",
+            "pos": [
+              205.34953908436714,
+              264.79132349884105
+            ],
+            "size": [
+              314.97395833333337,
+              577.65625
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 118
+              },
+              {
+                "localized_name": "positive",
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 119
+              },
+              {
+                "localized_name": "negative",
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 120
+              },
+              {
+                "localized_name": "latent_image",
+                "name": "latent_image",
+                "type": "LATENT",
+                "link": 61
+              },
+              {
+                "localized_name": "seed",
+                "name": "seed",
+                "type": "INT",
+                "widget": {
+                  "name": "seed"
+                },
+                "link": 165
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "LATENT",
+                "name": "LATENT",
+                "type": "LATENT",
+                "slot_index": 0,
+                "links": [
+                  58,
+                  135
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.8.2",
+              "Node name for S&R": "KSampler",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              667053,
+              "increment",
+              28,
+              4,
+              "euler",
+              "simple",
+              1
+            ]
+          },
+          {
+            "id": 31,
+            "type": "EmptyLatentImage",
+            "pos": [
+              -267.35748987173235,
+              454.5278768362361
+            ],
+            "size": [
+              210,
+              120.02604166666667
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "LATENT",
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  61
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.11.1",
+              "Node name for S&R": "EmptyLatentImage",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              1512,
+              1512,
+              1
+            ]
+          }
+        ],
+        "groups": [],
+        "links": [
+          {
+            "id": 61,
+            "origin_id": 31,
+            "origin_slot": 0,
+            "target_id": 3,
+            "target_slot": 3,
+            "type": "LATENT"
+          },
+          {
+            "id": 118,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 3,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 119,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 3,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 120,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 3,
+            "target_slot": 2,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 58,
+            "origin_id": 3,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 135,
+            "origin_id": 3,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "LATENT"
+          },
+          {
+            "id": 165,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 3,
+            "target_slot": 4,
+            "type": "INT"
+          }
+        ],
+        "extra": {
+          "workflowRendererVersion": "LG"
+        }
+      },
+      {
+        "id": "cc8fd5c1-f371-40a5-b25e-86d82c8f9768",
+        "version": 1,
+        "state": {
+          "lastGroupId": 0,
+          "lastNodeId": 94,
+          "lastLinkId": 170,
+          "lastRerouteId": 59
+        },
+        "revision": 0,
+        "config": {},
+        "name": "NN Upscaled 1.5",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -824.774937360865,
+            331.8717542311494,
+            120,
+            160
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            665.4161758434273,
+            375.15513554814294,
+            120,
+            60
+          ]
+        },
+        "inputs": [
+          {
+            "id": "e4936982-ab08-4f46-8c03-d51f81651301",
+            "name": "vae",
+            "type": "VAE",
+            "linkIds": [
+              153
+            ],
+            "localized_name": "vae",
+            "pos": [
+              -724.774937360865,
+              351.8717542311494
+            ]
+          },
+          {
+            "id": "9a7d45f1-ef9b-4f65-bfab-c74c68c64fca",
+            "name": "latent",
+            "type": "LATENT",
+            "linkIds": [
+              136
+            ],
+            "localized_name": "latent",
+            "pos": [
+              -724.774937360865,
+              371.8717542311494
+            ]
+          },
+          {
+            "id": "fd6637cf-7269-4c2a-ac8f-00bc70b17063",
+            "name": "model",
+            "type": "MODEL",
+            "linkIds": [
+              149
+            ],
+            "pos": [
+              -724.774937360865,
+              391.8717542311494
+            ]
+          },
+          {
+            "id": "c8319022-866e-421b-b50c-69db67432a6f",
+            "name": "positive",
+            "type": "CONDITIONING",
+            "linkIds": [
+              150
+            ],
+            "pos": [
+              -724.774937360865,
+              411.8717542311494
+            ]
+          },
+          {
+            "id": "2be7ef96-b5a6-45dc-b476-112ed8690355",
+            "name": "negative",
+            "type": "CONDITIONING",
+            "linkIds": [
+              151
+            ],
+            "pos": [
+              -724.774937360865,
+              431.8717542311494
+            ]
+          },
+          {
+            "id": "08f2fe91-77ac-4a2a-b6b6-34302d3b2c7d",
+            "name": "seed",
+            "type": "INT",
+            "linkIds": [
+              167
+            ],
+            "pos": [
+              -724.774937360865,
+              451.8717542311494
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "63fccf5c-76c6-4eaf-b043-021ede7ca046",
+            "name": "IMAGE",
+            "type": "IMAGE",
+            "linkIds": [
+              154
+            ],
+            "pos": [
+              685.4161758434273,
+              395.15513554814294
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 72,
+            "type": "UniversalNNLatentUpscale",
+            "pos": [
+              -408.90359799805606,
+              353.3917025115949
+            ],
+            "size": [
+              290.4090942382812,
+              106
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "latent",
+                "name": "latent",
+                "type": "LATENT",
+                "link": 136
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "LATENT",
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  148
+                ]
+              }
+            ],
+            "properties": {
+              "aux_id": "DenRakEiw/WAN_NN_Latent_Upscale",
+              "ver": "81569a615460d86cc6e94abca435ebf6861fa600",
+              "Node name for S&R": "UniversalNNLatentUpscale"
+            },
+            "widgets_values": [
+              "SDXL",
+              1.5,
+              false
+            ]
+          },
+          {
+            "id": 89,
+            "type": "VAEDecode",
+            "pos": [
+              465.0240704206117,
+              -20.155578526185064
+            ],
+            "size": [
+              140,
+              46
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "samples",
+                "name": "samples",
+                "type": "LATENT",
+                "link": 152
+              },
+              {
+                "localized_name": "vae",
+                "name": "vae",
+                "type": "VAE",
+                "link": 153
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "IMAGE",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  154
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.17.2",
+              "Node name for S&R": "VAEDecode"
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 88,
+            "type": "KSampler",
+            "pos": [
+              77.09289323761092,
+              55.76865729864269
+            ],
+            "size": [
+              270,
+              474
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 149
+              },
+              {
+                "localized_name": "positive",
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 150
+              },
+              {
+                "localized_name": "negative",
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 151
+              },
+              {
+                "localized_name": "latent_image",
+                "name": "latent_image",
+                "type": "LATENT",
+                "link": 148
+              },
+              {
+                "localized_name": "seed",
+                "name": "seed",
+                "type": "INT",
+                "widget": {
+                  "name": "seed"
+                },
+                "link": 167
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "LATENT",
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  152
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.17.2",
+              "Node name for S&R": "KSampler"
+            },
+            "widgets_values": [
+              832089025797713,
+              "randomize",
+              20,
+              3,
+              "euler",
+              "simple",
+              0.23916625976562444
+            ]
+          }
+        ],
+        "groups": [],
+        "links": [
+          {
+            "id": 136,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 72,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 148,
+            "origin_id": 72,
+            "origin_slot": 0,
+            "target_id": 88,
+            "target_slot": 3,
+            "type": "LATENT",
+            "parentId": 31
+          },
+          {
+            "id": 149,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 88,
+            "target_slot": 0,
+            "type": "MODEL",
+            "parentId": 29
+          },
+          {
+            "id": 150,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 88,
+            "target_slot": 1,
+            "type": "CONDITIONING",
+            "parentId": 35
+          },
+          {
+            "id": 151,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 88,
+            "target_slot": 2,
+            "type": "CONDITIONING",
+            "parentId": 36
+          },
+          {
+            "id": 152,
+            "origin_id": 88,
+            "origin_slot": 0,
+            "target_id": 89,
+            "target_slot": 0,
+            "type": "LATENT",
+            "parentId": 33
+          },
+          {
+            "id": 153,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 89,
+            "target_slot": 1,
+            "type": "VAE",
+            "parentId": 30
+          },
+          {
+            "id": 154,
+            "origin_id": 89,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "IMAGE",
+            "parentId": 38
+          },
+          {
+            "id": 167,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 88,
+            "target_slot": 4,
+            "type": "INT",
+            "parentId": 37
+          }
+        ],
+        "reroutes": [
+          {
+            "id": 25,
+            "pos": [
+              -70.82170958969841,
+              697.132484172667
+            ],
+            "linkIds": [
+              167
+            ]
+          },
+          {
+            "id": 26,
+            "pos": [
+              -89.04353023191773,
+              662.0831682285049
+            ],
+            "linkIds": [
+              151
+            ]
+          },
+          {
+            "id": 27,
+            "pos": [
+              -115.36398276246351,
+              620.8243774792479
+            ],
+            "linkIds": [
+              150
+            ]
+          },
+          {
+            "id": 28,
+            "pos": [
+              -318.73531369973057,
+              109.97078843251913
+            ],
+            "linkIds": [
+              153
+            ]
+          },
+          {
+            "id": 29,
+            "pos": [
+              -204.44843642702148,
+              75.42858266409776
+            ],
+            "linkIds": [
+              149
+            ]
+          },
+          {
+            "id": 30,
+            "parentId": 28,
+            "pos": [
+              -317.07531469442307,
+              22.93314962916944
+            ],
+            "linkIds": [
+              153
+            ]
+          },
+          {
+            "id": 31,
+            "pos": [
+              -106.24831409523205,
+              128.61986910271818
+            ],
+            "linkIds": [
+              148
+            ]
+          },
+          {
+            "id": 32,
+            "pos": [
+              413.6448352846548,
+              73.31180874978557
+            ],
+            "linkIds": [
+              152
+            ]
+          },
+          {
+            "id": 33,
+            "parentId": 32,
+            "pos": [
+              415.5756621033774,
+              -6.914825265715665
+            ],
+            "linkIds": [
+              152
+            ]
+          },
+          {
+            "id": 34,
+            "parentId": 27,
+            "pos": [
+              -47.95599729297186,
+              230.78070929827513
+            ],
+            "linkIds": [
+              150
+            ]
+          },
+          {
+            "id": 35,
+            "parentId": 34,
+            "pos": [
+              -22.350602744381078,
+              88.90586893201379
+            ],
+            "linkIds": [
+              150
+            ]
+          },
+          {
+            "id": 36,
+            "parentId": 26,
+            "pos": [
+              10.758847982192602,
+              109.56166672542014
+            ],
+            "linkIds": [
+              151
+            ]
+          },
+          {
+            "id": 37,
+            "parentId": 25,
+            "pos": [
+              27.462149868721824,
+              152.1356069394928
+            ],
+            "linkIds": [
+              167
+            ]
+          },
+          {
+            "id": 38,
+            "pos": [
+              666.5343690418297,
+              -8.471028890820422
+            ],
+            "linkIds": [
+              154
+            ]
+          }
+        ],
+        "extra": {
+          "workflowRendererVersion": "LG"
+        }
+      },
+      {
+        "id": "53744c11-2c5b-4c21-b482-18d7ec3688d7",
+        "version": 1,
+        "state": {
+          "lastGroupId": 0,
+          "lastNodeId": 94,
+          "lastLinkId": 170,
+          "lastRerouteId": 59
+        },
+        "revision": 0,
+        "config": {},
+        "name": "Ksamplers, Upscale, Image Latents",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            14.81178858153433,
+            158.4435896305747,
+            120,
+            120
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            1038.7709232275547,
+            180.22183639269915,
+            155.47272491455078,
+            80
+          ]
+        },
+        "inputs": [
+          {
+            "id": "8f2478da-ea41-4698-9fbc-2974994a19b6",
+            "name": "vae",
+            "type": "VAE",
+            "linkIds": [
+              142,
+              160
+            ],
+            "localized_name": "vae",
+            "pos": [
+              114.81178858153433,
+              178.4435896305747
+            ]
+          },
+          {
+            "id": "d5d3ae68-8eb4-4fe8-aa09-4eea271e8cdc",
+            "name": "model",
+            "type": "MODEL",
+            "linkIds": [
+              121,
+              155
+            ],
+            "localized_name": "model",
+            "pos": [
+              114.81178858153433,
+              198.4435896305747
+            ]
+          },
+          {
+            "id": "72b163ae-5400-46ee-93c7-09402aa972b1",
+            "name": "positive",
+            "type": "CONDITIONING",
+            "linkIds": [
+              122,
+              156
+            ],
+            "localized_name": "positive",
+            "pos": [
+              114.81178858153433,
+              218.4435896305747
+            ]
+          },
+          {
+            "id": "6d30697f-d9f1-4f54-b5f0-7b3e73d272c3",
+            "name": "negative",
+            "type": "CONDITIONING",
+            "linkIds": [
+              123,
+              157
+            ],
+            "localized_name": "negative",
+            "pos": [
+              114.81178858153433,
+              238.4435896305747
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "fbe116d8-9404-4611-a806-546dbdd39350",
+            "name": "IMAGE",
+            "type": "IMAGE",
+            "linkIds": [
+              161
+            ],
+            "label": "SIZE_SMALL_IMAGE",
+            "pos": [
+              1058.7709232275547,
+              200.22183639269915
+            ]
+          },
+          {
+            "id": "664b710e-41fb-4532-abc7-d9a4530b9f0b",
+            "name": "IMAGE_1",
+            "type": "IMAGE",
+            "linkIds": [
+              162
+            ],
+            "label": "SIZE_LARGE_IMAGE",
+            "pos": [
+              1058.7709232275547,
+              220.22183639269915
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 64,
+            "type": "418fb6a1-89b9-4045-a61b-5653b302d662",
+            "pos": [
+              281.8716432528107,
+              49.82599047190823
+            ],
+            "size": [
+              210,
+              98
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 121
+              },
+              {
+                "localized_name": "positive",
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 122
+              },
+              {
+                "localized_name": "negative",
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 123
+              },
+              {
+                "name": "seed",
+                "type": "INT",
+                "widget": {
+                  "name": "seed"
+                },
+                "link": 166
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "LATENT",
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  159
+                ]
+              },
+              {
+                "label": "LATENT_to_NN",
+                "name": "LATENT_1",
+                "type": "LATENT",
+                "links": [
+                  143
+                ]
+              }
+            ],
+            "properties": {
+              "proxyWidgets": [
+                [
+                  "3",
+                  "seed"
+                ]
+              ],
+              "cnr_id": "comfy-core",
+              "ver": "0.17.2"
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 93,
+            "type": "PrimitiveInt",
+            "pos": [
+              -91.96498581279364,
+              -104.1784630904253
+            ],
+            "size": [
+              210,
+              82
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "INT",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  166,
+                  168
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.17.2",
+              "Node name for S&R": "PrimitiveInt"
+            },
+            "widgets_values": [
+              1484,
+              "decrement"
+            ]
+          },
+          {
+            "id": 90,
+            "type": "VAEDecode",
+            "pos": [
+              538.9237493798736,
+              -231.73122443704574
+            ],
+            "size": [
+              140,
+              46
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "samples",
+                "name": "samples",
+                "type": "LATENT",
+                "link": 159
+              },
+              {
+                "localized_name": "vae",
+                "name": "vae",
+                "type": "VAE",
+                "link": 160
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "IMAGE",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  161
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.17.2",
+              "Node name for S&R": "VAEDecode"
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 75,
+            "type": "cc8fd5c1-f371-40a5-b25e-86d82c8f9768",
+            "pos": [
+              632.1072684109109,
+              170.51798794130917
+            ],
+            "size": [
+              210,
+              138
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 4,
+            "inputs": [
+              {
+                "localized_name": "vae",
+                "name": "vae",
+                "type": "VAE",
+                "link": 142
+              },
+              {
+                "localized_name": "latent",
+                "name": "latent",
+                "type": "LATENT",
+                "link": 143
+              },
+              {
+                "name": "model",
+                "type": "MODEL",
+                "link": 155
+              },
+              {
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 156
+              },
+              {
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 157
+              },
+              {
+                "name": "seed",
+                "type": "INT",
+                "widget": {
+                  "name": "seed"
+                },
+                "link": 168
+              }
+            ],
+            "outputs": [
+              {
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  162
+                ]
+              }
+            ],
+            "properties": {
+              "proxyWidgets": [
+                [
+                  "88",
+                  "seed"
+                ]
+              ],
+              "cnr_id": "comfy-core",
+              "ver": "0.17.2"
+            },
+            "widgets_values": []
+          }
+        ],
+        "groups": [],
+        "links": [
+          {
+            "id": 143,
+            "origin_id": 64,
+            "origin_slot": 1,
+            "target_id": 75,
+            "target_slot": 1,
+            "type": "LATENT",
+            "parentId": 45
+          },
+          {
+            "id": 142,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 75,
+            "target_slot": 0,
+            "type": "VAE"
+          },
+          {
+            "id": 121,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 64,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 122,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 64,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 123,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 64,
+            "target_slot": 2,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 155,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 75,
+            "target_slot": 2,
+            "type": "MODEL",
+            "parentId": 48
+          },
+          {
+            "id": 156,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 75,
+            "target_slot": 3,
+            "type": "CONDITIONING",
+            "parentId": 47
+          },
+          {
+            "id": 157,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 75,
+            "target_slot": 4,
+            "type": "CONDITIONING",
+            "parentId": 46
+          },
+          {
+            "id": 159,
+            "origin_id": 64,
+            "origin_slot": 0,
+            "target_id": 90,
+            "target_slot": 0,
+            "type": "LATENT",
+            "parentId": 44
+          },
+          {
+            "id": 160,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 90,
+            "target_slot": 1,
+            "type": "VAE"
+          },
+          {
+            "id": 161,
+            "origin_id": 90,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "IMAGE",
+            "parentId": 52
+          },
+          {
+            "id": 162,
+            "origin_id": 75,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "IMAGE",
+            "parentId": 51
+          },
+          {
+            "id": 166,
+            "origin_id": 93,
+            "origin_slot": 0,
+            "target_id": 64,
+            "target_slot": 3,
+            "type": "INT",
+            "parentId": 42
+          },
+          {
+            "id": 168,
+            "origin_id": 93,
+            "origin_slot": 0,
+            "target_id": 75,
+            "target_slot": 5,
+            "type": "INT",
+            "parentId": 39
+          }
+        ],
+        "reroutes": [
+          {
+            "id": 39,
+            "parentId": 40,
+            "pos": [
+              537.5428775324934,
+              285.44959692675314
+            ],
+            "linkIds": [
+              168
+            ]
+          },
+          {
+            "id": 40,
+            "pos": [
+              538.8214066173965,
+              -92.17504792053437
+            ],
+            "linkIds": [
+              168
+            ]
+          },
+          {
+            "id": 41,
+            "parentId": 53,
+            "pos": [
+              206.52726050853863,
+              0.6142720345632324
+            ],
+            "linkIds": [
+              166
+            ]
+          },
+          {
+            "id": 42,
+            "parentId": 43,
+            "pos": [
+              74.15992307510176,
+              124.97188765663643
+            ],
+            "linkIds": [
+              166
+            ]
+          },
+          {
+            "id": 43,
+            "parentId": 41,
+            "pos": [
+              70.99945224854311,
+              2.559816921260421
+            ],
+            "linkIds": [
+              166
+            ]
+          },
+          {
+            "id": 44,
+            "pos": [
+              494.63890556708594,
+              -217.66557089229065
+            ],
+            "linkIds": [
+              159
+            ]
+          },
+          {
+            "id": 45,
+            "pos": [
+              497.700737746967,
+              200.8620754031764
+            ],
+            "linkIds": [
+              143
+            ]
+          },
+          {
+            "id": 46,
+            "pos": [
+              379.47184063117754,
+              261.6040449441782
+            ],
+            "linkIds": [
+              157
+            ]
+          },
+          {
+            "id": 47,
+            "pos": [
+              378.4595284962226,
+              242.61632337696142
+            ],
+            "linkIds": [
+              156
+            ]
+          },
+          {
+            "id": 48,
+            "pos": [
+              420.9771436969056,
+              223.62866921408815
+            ],
+            "linkIds": [
+              155
+            ]
+          },
+          {
+            "id": 49,
+            "pos": [
+              689.7215214469412,
+              -5.717757617308571
+            ],
+            "linkIds": [
+              161
+            ]
+          },
+          {
+            "id": 50,
+            "parentId": 49,
+            "pos": [
+              913.8192252941432,
+              -6.004977953719104
+            ],
+            "linkIds": [
+              161
+            ]
+          },
+          {
+            "id": 51,
+            "pos": [
+              916.0755676674313,
+              216.5424168650602
+            ],
+            "linkIds": [
+              162
+            ]
+          },
+          {
+            "id": 52,
+            "parentId": 50,
+            "pos": [
+              917.043326282991,
+              197.3284764538679
+            ],
+            "linkIds": [
+              161
+            ]
+          },
+          {
+            "id": 53,
+            "pos": [
+              210.83568895342117,
+              -136.39737165759075
+            ],
+            "linkIds": [
+              166
+            ]
+          }
+        ],
+        "extra": {
+          "workflowRendererVersion": "LG"
+        }
+      }
+    ]
+  },
+  "config": {},
+  "extra": {
+    "frontendVersion": "1.41.20",
+    "reroutes": [
+      {
+        "id": 19,
+        "pos": [
+          507.648947689951,
+          143.68620289507322
+        ],
+        "linkIds": [
+          163
+        ]
+      },
+      {
+        "id": 20,
+        "pos": [
+          509.1366355549957,
+          470.0064192037065
+        ],
+        "linkIds": [
+          164
+        ]
+      },
+      {
+        "id": 21,
+        "pos": [
+          174.73411799978558,
+          260.4536093354513
+        ],
+        "linkIds": [
+          144
+        ]
+      },
+      {
+        "id": 22,
+        "pos": [
+          142.3397589573387,
+          279.44129720049636
+        ],
+        "linkIds": [
+          145
+        ]
+      },
+      {
+        "id": 23,
+        "pos": [
+          103.87145970081863,
+          299.44129720049636
+        ],
+        "linkIds": [
+          146
+        ]
+      },
+      {
+        "id": 24,
+        "pos": [
+          63.88465853969407,
+          317.9227952958922
+        ],
+        "linkIds": [
+          147
+        ]
+      }
+    ],
+    "workflowRendererVersion": "LG",
+    "ue_links": [],
+    "links_added_by_ue": [],
+    "ds": {
+      "scale": 0.905507760391962,
+      "offset": [
+        1642.4834289202474,
+        -17.423614200358926
+      ]
+    },
+    "linkExtensions": [
+      {
+        "id": 144,
+        "parentId": 21
+      },
+      {
+        "id": 145,
+        "parentId": 22
+      },
+      {
+        "id": 146,
+        "parentId": 23
+      },
+      {
+        "id": 147,
+        "parentId": 24
+      },
+      {
+        "id": 163,
+        "parentId": 19
+      },
+      {
+        "id": 164,
+        "parentId": 20
+      }
+    ]
+  },
+  "version": 0.4
+}
